@@ -37,7 +37,7 @@ Speech to Text Home Page:
 
 Speech to Text Example:
 
-<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment6/blob/master/Documentation/p5.PNG">
+<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment6/blob/master/Documentation/p5.png">
 
 Google Knowledge Graph Home Page:
 
