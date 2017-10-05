@@ -3,4 +3,8 @@ In this tutorial, we are introducing the usage of any 2 web services using the I
 1. Home Page
 <img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment6/blob/master/Documentation/HomePage.png">
 
+2. GoogleKnowledge Services Home Page
+<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment6/blob/master/Documentation/GoogleKnowledgeGraphSearch.jpg">
+
+
 
