@@ -4,7 +4,24 @@ In this tutorial, we are introducing the usage of any 2 web services using the I
 <img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment6/blob/master/Documentation/HomePage.png">
 
 2. GoogleKnowledge Services Home Page
-<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment6/blob/master/Documentation/GoogleKnowledgeGraphSearch.jpg">
+<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment6/blob/master/Documentation/GoogleKnowledgeGraphSearch.png">
+
+
+3. GoogleKnowledge Search API Examples:
+
+a) <img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment6/blob/master/Documentation/GKG1.png">
+
+b) <img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment6/blob/master/Documentation/GKG2.png">
+
+c) <img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment6/blob/master/Documentation/GKG3.png">
+
+4. Speech to Translate Home Page:
+
+<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment6/blob/master/Documentation/STTHome.png">
+
+5. Speech to Text Example:
+<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment6/blob/master/Documentation/STT1.png">
+
 
 
 
