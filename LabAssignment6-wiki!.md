@@ -32,16 +32,16 @@ c) <img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment6/
 Mobile Implementation:
 
 Speech to Text Home Page:
-<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment6/blob/master/Documentation/p2.png">
+<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment6/blob/master/Documentation/p2.PNG">
 
 Speech to Text Example:
-<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment6/blob/master/Documentation/p5.png">
+<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment6/blob/master/Documentation/p5.PNG">
 
 Google Knowledge Graph Home Page:
-<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment6/blob/master/Documentation/p3.png">
+<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment6/blob/master/Documentation/p3.PNG">
 
 Google Knowledge Graph Example:
-<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment6/blob/master/Documentation/p4.png">
+<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment6/blob/master/Documentation/p4.PNG">
 
 
 
