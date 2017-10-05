@@ -29,5 +29,21 @@ c) <img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment6/
 <img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment6/blob/master/Documentation/STT1.png">
 
 
+Mobile Implementation:
+
+Speech to Text Home Page:
+<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment6/blob/master/Documentation/p2.png">
+
+Speech to Text Example:
+<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment6/blob/master/Documentation/p5.png">
+
+Google Knowledge Graph Home Page:
+<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment6/blob/master/Documentation/p3.png">
+
+Google Knowledge Graph Example:
+a) <img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment6/blob/master/Documentation/p4.png">
+
+
+
 
 
