@@ -21,7 +21,7 @@ b) <img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment6/
 
 c) <img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment6/blob/master/Documentation/GKG3.png">
 
-4. Speech to Translate Home Page:
+4. Speech to Text Home Page:
 
 <img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment6/blob/master/Documentation/STTHome.png">
 
