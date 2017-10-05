@@ -41,7 +41,7 @@ Google Knowledge Graph Home Page:
 <img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment6/blob/master/Documentation/p3.png">
 
 Google Knowledge Graph Example:
-a) <img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment6/blob/master/Documentation/p4.png">
+<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment6/blob/master/Documentation/p4.png">
 
 
 
